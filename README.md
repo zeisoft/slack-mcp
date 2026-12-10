@@ -37,7 +37,7 @@ Public channels need nothing: the app can post to them without joining. A privat
 
 **3. Ask for something to be sent, and name the channel**
 
-Say what you want posted. Your assistant asks which channel and posts it. To approve each message first, edit the connection and switch on Ask before sending: every post then waits on a card showing the exact text and channel. It posts what you asked for, when you ask.
+Say what you want posted. Your assistant asks which channel and posts it. Your AI assistant asks you before each post goes out. It posts what you asked for, when you ask.
 
 **4. Check it from the Connections screen**
 
@@ -162,27 +162,27 @@ Full walkthrough: [heymetra.com/mcp/antigravity/](https://heymetra.com/mcp/antig
 
 ## What it may and may not touch
 
-Send a message to a Slack channel you name. Everyone in that channel sees it, and it cannot be unsent. Switch on Ask before sending to approve each one first.
+Send a message to a Slack channel you name. Everyone in that channel sees it, and it cannot be unsent. Your AI assistant asks you before it sends.
 
-Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 
 Permissions are switched on per connection, and one you leave off is a tool your assistant never sees.
 
 | Permission | What it covers | Changes anything? |
 |---|---|---|
 | **Included with the connection** | What HeyMetra needs to set the connection up, and nothing more. It cannot be switched off on its own; to withdraw it, remove the connection. | No, read only |
-| **Send messages** | Let your assistant post to this channel. Turn it off and only the test button can reach it. | Yes — every change waits for your approval |
-| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also propose changes: none is applied until you approve it, and HeyMetra cannot undo one afterwards. | Yes — every change waits for your approval |
+| **Send messages** | Let your assistant post to this channel. Turn it off and only the test button can reach it. | Yes — your AI assistant asks you before each change |
+| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also make changes: your assistant asks you before each one, and HeyMetra cannot undo one afterwards. | Yes — your AI assistant asks you before each change |
 
 <details>
 <summary>What each permission lets an assistant do, in full</summary>
 
-- Send a message to a Slack channel you name. Everyone in that channel sees it, and it cannot be unsent. Switch on Ask before sending to approve each one first.
+- Send a message to a Slack channel you name. Everyone in that channel sees it, and it cannot be unsent. Your AI assistant asks you before it sends.
 - Ask anything about this account and get the answer from its live data. Reads only, and the figures are the provider's own rather than ones HeyMetra has checked.
-- Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+- Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 </details>
 
-It sends at most 20 messages a rolling day, counted separately from account changes. Turn on Ask before sending and every message waits for your yes first. [How that works](https://heymetra.com/security/).
+It sends at most 20 messages a rolling day, counted separately from account changes. Your AI assistant asks you before each message. [How that works](https://heymetra.com/security/).
 
 ## When something goes wrong
 
@@ -209,7 +209,7 @@ It sends at most 20 messages a rolling day, counted separately from account chan
 
 **Why:** Your assistant posts to the channel it was given. A channel name that came from the conversation rather than from you can be the wrong one.
 
-**Fix:** Name the channel yourself, or switch on Ask before sending so every post shows its channel before it goes. HeyMetra cannot unsend a Slack message afterwards, and neither can Slack.
+**Fix:** Name the channel yourself, and check it when your AI assistant asks you before it sends. HeyMetra cannot unsend a Slack message afterwards, and neither can Slack.
 
 </details>
 
@@ -224,7 +224,7 @@ It sends at most 20 messages a rolling day, counted separately from account chan
 
 ## What HeyMetra does with Slack
 
-Install the app once into your Slack workspace. There is no channel to pick while connecting: the install reaches every public channel in your workspace, plus any private one you invite it to. When you ask for something to be sent, your assistant asks which channel and posts it there. If you would rather see each message first, switch on Ask before sending for this connection and every post waits for your approval. Everyone in that channel sees what is posted and a posted message cannot be unsent. HeyMetra can list your channels so your assistant can ask which one, and it cannot read message history.
+Install the app once into your Slack workspace. There is no channel to pick while connecting: the install reaches every public channel in your workspace, plus any private one you invite it to. When you ask for something to be sent, your assistant asks which channel and posts it there. Your AI assistant also asks you before each post goes out. Everyone in that channel sees what is posted and a posted message cannot be unsent. HeyMetra can list your channels so your assistant can ask which one, and it cannot read message history.
 
 <details>
 <summary>About Slack</summary>
@@ -240,7 +240,7 @@ The reason to send to Slack through HeyMetra rather than through a server that o
 
 **Analytics** — [Google Analytics 4](https://github.com/zeisoft/google-analytics-4-mcp) · [Google Search Console](https://github.com/zeisoft/google-search-console-mcp) · [PostHog](https://github.com/zeisoft/posthog-mcp)
 
-**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [Amazon Seller Central](https://github.com/zeisoft/amazon-seller-central-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
+**Ecommerce** — [Trendyol](https://github.com/zeisoft/trendyol-mcp) · [n11](https://github.com/zeisoft/n11-mcp) · [Çiçeksepeti](https://github.com/zeisoft/ciceksepeti-mcp) · [ikas](https://github.com/zeisoft/ikas-mcp) · [WooCommerce](https://github.com/zeisoft/woocommerce-mcp)
 
 **Revenue & CRM** — [Stripe](https://github.com/zeisoft/stripe-mcp) · [Zoho CRM](https://github.com/zeisoft/zoho-crm-mcp) · [Zoho SalesIQ](https://github.com/zeisoft/zoho-salesiq-mcp) · [Zoho Marketing Automation](https://github.com/zeisoft/zoho-marketing-automation-mcp)
 
